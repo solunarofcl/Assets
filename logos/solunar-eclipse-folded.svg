@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="foldBlade" x1="-12" y1="-216" x2="14" y2="-144" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="38%" stop-color="#d4d4d4"/>
+      <stop offset="76%" stop-color="#303030"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+    <linearGradient id="foldMoon" x1="168" y1="344" x2="314" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="35%" stop-color="#e0e0e0"/>
+      <stop offset="72%" stop-color="#444444"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+    <linearGradient id="foldSun" x1="344" y1="168" x2="210" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="36%" stop-color="#d6d6d6"/>
+      <stop offset="74%" stop-color="#383838"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+    <radialGradient id="foldBgGlow" cx="50%" cy="50%" r="44%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="#000000"/>
+  <circle cx="256" cy="256" r="200" fill="url(#foldBgGlow)"/>
+  
+      <path d="M -10 -216 A 12 12 0 0 1 14 -212 C 22 -192, 18 -166, 8 -144 L -12 -148 C -16 -172, -16 -196, -10 -216 Z"
+            fill="url(#foldBlade)"
+            transform="translate(256,256) rotate(0)"/>
+
+      <path d="M -10 -216 A 12 12 0 0 1 14 -212 C 22 -192, 18 -166, 8 -144 L -12 -148 C -16 -172, -16 -196, -10 -216 Z"
+            fill="url(#foldBlade)"
+            transform="translate(256,256) rotate(45)"/>
+
+      <path d="M -10 -216 A 12 12 0 0 1 14 -212 C 22 -192, 18 -166, 8 -144 L -12 -148 C -16 -172, -16 -196, -10 -216 Z"
+            fill="url(#foldBlade)"
+            transform="translate(256,256) rotate(90)"/>
+
+      <path d="M -10 -216 A 12 12 0 0 1 14 -212 C 22 -192, 18 -166, 8 -144 L -12 -148 C -16 -172, -16 -196, -10 -216 Z"
+            fill="url(#foldBlade)"
+            transform="translate(256,256) rotate(135)"/>
+
+      <path d="M -10 -216 A 12 12 0 0 1 14 -212 C 22 -192, 18 -166, 8 -144 L -12 -148 C -16 -172, -16 -196, -10 -216 Z"
+            fill="url(#foldBlade)"
+            transform="translate(256,256) rotate(180)"/>
+
+      <path d="M -10 -216 A 12 12 0 0 1 14 -212 C 22 -192, 18 -166, 8 -144 L -12 -148 C -16 -172, -16 -196, -10 -216 Z"
+            fill="url(#foldBlade)"
+            transform="translate(256,256) rotate(225)"/>
+
+      <path d="M -10 -216 A 12 12 0 0 1 14 -212 C 22 -192, 18 -166, 8 -144 L -12 -148 C -16 -172, -16 -196, -10 -216 Z"
+            fill="url(#foldBlade)"
+            transform="translate(256,256) rotate(270)"/>
+
+      <path d="M -10 -216 A 12 12 0 0 1 14 -212 C 22 -192, 18 -166, 8 -144 L -12 -148 C -16 -172, -16 -196, -10 -216 Z"
+            fill="url(#foldBlade)"
+            transform="translate(256,256) rotate(315)"/>
+  <g transform="translate(106, 406) scale(0.3125)">
+    <path d="M567-364.5Q630-328 702-308q-40 51-98 79.5T481-200q-117 0-198.5-81.5T201-480q0-65 28.5-123t79.5-98q20 72 56.5 135T453-452q51 51 114 87.5Z" fill="url(#foldMoon)"/>
+    <path d="M743-380q-20-5-39.5-11T665-405q8-18 11.5-36.5T680-480q0-83-58.5-141.5T480-680q-20 0-38.5 3.5T405-665q-8-19-13.5-38T381-742q24-9 49-13.5t51-4.5q117 0 198.5 81.5T761-480q0 26-4.5 51T743-380Z" fill="url(#foldSun)"/>
+  </g>
+</svg>
