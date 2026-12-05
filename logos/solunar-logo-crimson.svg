@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg-solunar-logo-crimson" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090508"/>
+      <stop offset="50%" stop-color="#190910"/>
+      <stop offset="100%" stop-color="#0c050a"/>
+    </linearGradient>
+    <radialGradient id="flareA-solunar-logo-crimson" cx="22%" cy="22%" r="72%">
+      <stop offset="0%" stop-color="#d92b4b" stop-opacity="0.66"/>
+      <stop offset="55%" stop-color="#d92b4b" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#d92b4b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="flareB-solunar-logo-crimson" cx="82%" cy="80%" r="74%">
+      <stop offset="0%" stop-color="#9e2664" stop-opacity="0.54"/>
+      <stop offset="55%" stop-color="#9e2664" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#9e2664" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aura-solunar-logo-crimson" cx="50%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#ff4d6d" stop-opacity="0.26"/>
+      <stop offset="65%" stop-color="#ff4d6d" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ff4d6d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ring-solunar-logo-crimson" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff758f" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#b51d2e" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="glyph-solunar-logo-crimson" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff5f7"/>
+      <stop offset="100%" stop-color="#ffd6e0"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg-solunar-logo-crimson)"/>
+  <rect width="512" height="512" fill="url(#flareA-solunar-logo-crimson)"/>
+  <rect width="512" height="512" fill="url(#flareB-solunar-logo-crimson)"/>
+  <circle cx="256" cy="256" r="210" fill="url(#aura-solunar-logo-crimson)"/>
+  <circle cx="256" cy="256" r="186" fill="none" stroke="url(#ring-solunar-logo-crimson)" stroke-width="2.2"/>
+  <circle cx="108" cy="126" r="2.2" fill="#ffccd5" opacity="0.65"/>
+  <circle cx="394" cy="112" r="1.8" fill="#ffccd5" opacity="0.55"/>
+  <circle cx="408" cy="376" r="2.4" fill="#ffccd5" opacity="0.6"/>
+  <circle cx="118" cy="392" r="1.6" fill="#ffccd5" opacity="0.5"/>
+  <g transform="translate(106, 406) scale(0.3125)">
+    <path d="M337.5-463Q311-498 289-537q-5 14-6.5 28.5T281-480q0 83 58 141t141 58q14 0 28.5-2t28.5-6q-39-22-74-48.5T396-396q-32-32-58.5-67ZM567-364.5Q630-328 702-308q-40 51-98 79.5T481-200q-117 0-198.5-81.5T201-480q0-65 28.5-123t79.5-98q20 72 56.5 135T453-452q51 51 114 87.5ZM743-380q-20-5-39.5-11T665-405q8-18 11.5-36.5T680-480q0-83-58.5-141.5T480-680q-20 0-38.5 3.5T405-665q-8-19-13.5-38T381-742q24-9 49-13.5t51-4.5q117 0 198.5 81.5T761-480q0 26-4.5 51T743-380ZM440-840v-120h80v120h-80Zm0 840v-120h80V0h-80Zm323-706-57-57 85-84 57 56-85 85ZM169-113l-57-56 85-85 57 57-85 84Zm671-327v-80h120v80H840ZM0-440v-80h120v80H0Zm791 328-85-85 57-57 84 85-56 57ZM197-706l-84-85 56-57 85 85-57 57Zm199 310Z" fill="url(#glyph-solunar-logo-crimson)"/>
+  </g>
+</svg>
