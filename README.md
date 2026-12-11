@@ -1,13 +1,12 @@
 # 🎨 Solunar Assets
 
-Static wallpapers, SVG icons, and theme previews for the **[Solunar](https://github.com/solunarofcl/Solunar)** Discord theme ecosystem.
+Static wallpapers, SVG icons, and logos for the **[Solunar](https://github.com/solunarofcl/Solunar)** Discord theme ecosystem.
 
 ## Contents
 
-* `images/` — High-resolution wallpapers for all 10 official [Solunar Themes](https://github.com/solunarofcl/Themes).
+* `images/` — High-resolution wallpapers for all 32 official [Solunar Themes](https://github.com/solunarofcl/Themes).
 * `icons/` — Vector icons (`discord.svg`, `pill.svg`, `solunar.svg`).
-* `logos/` — 512x512 gradient Solunar brand logos (`eclipse`, `aurora`, `crimson`) in SVG & PNG.
-* `preview/` — Theme layout showcase previews.
+* `logos/` — Gradient Solunar brand logos in SVG & PNG.
 
 ## Usage (CDN / Raw)
 
